@@ -1,0 +1,7 @@
+sdkconfig
+build/
+managed_components/
+dependencies.lock
+*.bin
+*.elf
+*.map
